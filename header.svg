@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1B3A"/><stop offset="1" stop-color="#12305f"><animate attributeName="stop-color" values="#12305f;#0e5560;#12305f" dur="8s" repeatCount="indefinite"/></stop></linearGradient></defs>
+<rect width="900" height="260" rx="18" fill="url(#g)"/>
+<g fill="#22d3c5" opacity=".35"><circle cx="90" cy="60" r="4"><animate attributeName="cy" values="60;40;60" dur="4s" repeatCount="indefinite"/></circle><circle cx="780" cy="190" r="5"><animate attributeName="cy" values="190;165;190" dur="5s" repeatCount="indefinite"/></circle><circle cx="640" cy="50" r="3"><animate attributeName="cy" values="50;70;50" dur="3.5s" repeatCount="indefinite"/></circle></g>
+<text x="450" y="110" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="64" font-weight="800" fill="#fff">Mohamed <tspan fill="#22d3c5">BeKa</tspan><animate attributeName="opacity" values="0;1" dur="1.5s" fill="freeze"/></text>
+<text x="450" y="160" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="24" fill="#cfe8ff">Senior Software Engineer · Founder of Venrix</text>
+<rect x="300" y="185" width="300" height="4" rx="2" fill="#22d3c5"><animate attributeName="width" values="0;300;300" dur="3s" fill="freeze"/><animate attributeName="x" values="450;300;300" dur="3s" fill="freeze"/></rect>
+<text x="450" y="228" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" fill="#9fb6d6">Websites · Online stores · Custom software · SaaS</text>
+</svg>
